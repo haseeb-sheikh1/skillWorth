@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","framework":"fastapi","functions":{"api/main.py":{"includeFiles":"{artifacts/**,static/**}"}}}

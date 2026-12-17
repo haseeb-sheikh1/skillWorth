@@ -1,0 +1,132 @@
+{
+  "categories": {
+    "Age": [
+      "25_34",
+      "35_44",
+      "45_54",
+      "55_64",
+      "65plus"
+    ],
+    "Education": [
+      "Bachelor",
+      "Master",
+      "Other",
+      "Primary",
+      "Professional_PhD",
+      "Secondary",
+      "Some_college"
+    ],
+    "Employment": [
+      "Freelancer"
+    ],
+    "DevType": [
+      "Academic_researcher",
+      "Applied_scientist",
+      "Architect_software_or_solutions",
+      "Cloud_infrastructure_engineer",
+      "Cybersecurity_or_InfoSec_professional",
+      "Data_engineer",
+      "Data_or_business_analyst",
+      "Data_scientist",
+      "DevOps_engineer_or_professional",
+      "Developer_QA_or_test",
+      "Developer_back_end",
+      "Developer_desktop_or_enterprise_applications",
+      "Developer_embedded_applications_or_devices",
+      "Developer_front_end",
+      "Developer_full_stack",
+      "Developer_game_or_graphics",
+      "Developer_mobile",
+      "Engineering_manager",
+      "Founder_technology_or_otherwise",
+      "Other",
+      "Product_manager",
+      "Project_manager",
+      "Senior_executive_C_suite_VP_etc",
+      "Support_engineer_or_analyst",
+      "System_administrator"
+    ],
+    "OrgSize": [
+      "10000plus",
+      "1000_4999",
+      "100_499",
+      "20_99",
+      "5000_9999",
+      "500_999",
+      "Unknown",
+      "under_20"
+    ],
+    "Role": [
+      "Manager",
+      "Unknown"
+    ],
+    "RemoteWork": [
+      "Hybrid",
+      "In_person",
+      "Remote",
+      "Unknown"
+    ],
+    "Industry": [
+      "Computer_Systems_Design_and_Services",
+      "Energy",
+      "Fintech",
+      "Government",
+      "Healthcare",
+      "Higher_Education",
+      "Insurance",
+      "Internet_Telecomm_or_Information_Services",
+      "Manufacturing",
+      "Media_Advertising_Services",
+      "Other",
+      "Retail_and_Consumer_Services",
+      "Software_Development",
+      "Transportation_or_Supply_Chain"
+    ],
+    "Country": [
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Czech_Republic",
+      "Denmark",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "India",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Mexico",
+      "Netherlands",
+      "New_Zealand",
+      "Norway",
+      "Other",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Russian_Federation",
+      "South_Africa",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "Turkey",
+      "UK",
+      "USA",
+      "Ukraine"
+    ]
+  },
+  "reference": {
+    "Age": "Under 25 / other",
+    "Education": "Associate / other",
+    "Employment": "Employed / other",
+    "Role": "Individual contributor",
+    "RemoteWork": "Other / not reported",
+    "Industry": "Other / not reported",
+    "Country": "Other / not listed"
+  }
+}
