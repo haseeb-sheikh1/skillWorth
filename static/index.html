@@ -3,22 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f8fa">
-  <meta name="description" content="Get a thoughtful estimate of your earning potential based on your professional profile.">
+  <meta name="description" content="Estimate an annual salary from a professional profile.">
   <title>SkillWorth — Salary estimate</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-  <header class="site-header"><a class="brand" href="/" aria-label="SkillWorth home"><span class="brand-mark">S</span>SkillWorth</a><a class="header-link" href="#how-it-works">How it works <span aria-hidden="true">↗</span></a></header>
+  <header><a class="brand" href="/">SkillWorth</a></header>
   <main>
-    <section class="hero"><p class="eyebrow"><span class="eyebrow-dot"></span> YOUR CAREER, IN CONTEXT</p><h1>Make sense of<br>your <span>earning potential.</span></h1><p class="hero-copy">A salary estimate shaped by your experience, role, and work profile. Add a few details to see where you might stand.</p><div class="trust-note"><span aria-hidden="true">✦</span> Based on survey data from software professionals</div></section>
-    <section class="estimate-card" aria-labelledby="form-title"><div class="card-heading"><div><p class="card-kicker">PERSONALIZED ESTIMATE</p><h2 id="form-title">Tell us about your work</h2></div><span class="step-mark">01 <i>/ 01</i></span></div><form id="form"><div class="form-grid" id="fields"></div><button id="submit-button" type="submit">Get my estimate <span aria-hidden="true">→</span></button></form><div id="result" aria-live="polite" aria-atomic="true"></div><p class="disclaimer">Your estimate is for informational purposes and may differ from actual compensation.</p></section>
+    <section class="intro"><h1>Salary estimate</h1><p>Enter your work details to get an estimated annual salary in USD.</p></section>
+    <section class="form-card" aria-label="Salary estimate form">
+      <form id="form"><div class="form-grid" id="fields"></div><button id="submit-button" type="submit">Estimate salary</button></form>
+      <div id="result" aria-live="polite" aria-atomic="true"></div>
+      <p class="note">This estimate is based on survey data and may differ from actual compensation.</p>
+    </section>
   </main>
-  <section class="how" id="how-it-works"><div class="how-icon" aria-hidden="true">i</div><div><h2>A useful reference, not a promise.</h2><p>Compensation varies by company, location, and market conditions. Use this estimate as one input when thinking about your next career move.</p></div></section>
-  <footer><a class="brand footer-brand" href="/">SkillWorth</a><span>Salary insights for your next step.</span></footer>
+  <footer>SkillWorth <span>Salary estimates for reference</span></footer>
   <script src="/static/app.js" defer></script>
 </body>
 </html>
