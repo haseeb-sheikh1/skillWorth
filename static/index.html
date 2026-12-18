@@ -3,26 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Estimate an annual salary from a professional profile.">
+  <meta name="theme-color" content="#f4f2ed">
+  <meta name="description" content="Estimate your annual salary with SkillWorth.">
   <title>SkillWorth — Salary estimate</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-  <header><a class="brand" href="/">SkillWorth</a></header>
-  <main>
-    <section class="intro"><h1>Salary estimate</h1><p>Based on your experience and work profile.</p></section>
-    <section class="form-card" aria-label="Salary estimate form">
-      <form id="form"><div class="form-grid" id="fields"></div><button id="submit-button" type="submit">Estimate salary</button></form>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="SkillWorth home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 9l5 14 6-10 6 10 5-14" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="round"/></svg></span>
+        SkillWorth
+      </a>
+    </div>
+  </header>
+  <main class="workspace">
+    <section class="form-card" aria-labelledby="profile-title">
+      <div class="card-heading"><div><h1 id="profile-title">Salary estimate</h1><p>Estimate your annual compensation.</p></div><span class="currency">USD / year</span></div>
+      <form id="form">
+        <div id="fields">
+          <div class="form-grid" id="experience-fields"></div>
+          <div class="form-grid" id="work-fields"></div>
+        </div>
+        <div class="form-actions"><button id="submit-button" type="submit">Estimate salary <span aria-hidden="true">→</span></button></div>
+      </form>
       <div id="result" aria-live="polite" aria-atomic="true"></div>
       <p class="note">Survey-based estimate. Actual compensation may vary.</p>
     </section>
   </main>
-<script src="/static/app.js" defer></script>
+  <script src="/static/app.js" defer></script>
 </body>
 </html>
-
 
 
