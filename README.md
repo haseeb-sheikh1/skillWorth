@@ -10,7 +10,7 @@ python -m ml.train
 uvicorn api.main:app --reload
 ```
 
-Open hhttps://skillworth-mu.vercel.app API health: `/api/health`; options: `/api/options`.
+Open https://skillworth-mu.vercel.app API health: `/api/health`; options: `/api/options`.
 
 Training uses an 80/20 random holdout split (`random_state=42`), fits scikit-learn `LinearRegression` on all 103 predictors, reports R²/MAE/RMSE, then refits on the full dataset and saves the model and feature metadata to `artifacts/`.
 
